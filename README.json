@@ -65,7 +65,7 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-09-24T18:49:30Z",
-            "open_issues": 94,
+            "open_issues": 95,
             "owner": "meta-pytorch",
             "repo": "opacus",
             "stars": 1972,
@@ -122,7 +122,7 @@
             "open_issues": 65,
             "owner": "arx-deidentifier",
             "repo": "arx",
-            "stars": 741,
+            "stars": 740,
             "topics": [
               "arx",
               "cross-platform",
@@ -358,7 +358,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T03:33:19.303Z",
+    "last_updated": "2026-11-29T02:39:55.786Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of differential privacy libraries, courses, and readings",
