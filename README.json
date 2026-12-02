@@ -15,11 +15,11 @@
             "id": 206320938,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T16:31:21Z",
-            "open_issues": 89,
+            "last_commit": "2026-12-02T14:38:19Z",
+            "open_issues": 87,
             "owner": "google",
             "repo": "differential-privacy",
-            "stars": 3380,
+            "stars": 3381,
             "topics": [
               "anonymization",
               "differential-privacy",
@@ -92,7 +92,7 @@
             "id": 192547145,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-26T14:47:27Z",
+            "last_commit": "2026-12-02T15:07:12Z",
             "open_issues": 19,
             "owner": "IBM",
             "repo": "differential-privacy-library",
@@ -195,8 +195,8 @@
             "id": 484230611,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T00:30:32Z",
-            "open_issues": 35,
+            "last_commit": "2026-12-01T23:57:49Z",
+            "open_issues": 45,
             "owner": "google-parfait",
             "repo": "jax_privacy",
             "stars": 200,
@@ -290,7 +290,7 @@
           "description": "Differentially private gradient boosted trees at scale, built on XGBoost.",
           "children": [],
           "repo_info": {
-            "archived": false,
+            "archived": true,
             "description": null,
             "homepage": null,
             "id": 417440283,
@@ -358,7 +358,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T10:13:10.027Z",
+    "last_updated": "2026-12-02T17:02:04.388Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of differential privacy libraries, courses, and readings",
