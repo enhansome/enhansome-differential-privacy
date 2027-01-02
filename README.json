@@ -15,11 +15,11 @@
             "id": 206320938,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T14:38:19Z",
-            "open_issues": 87,
+            "last_commit": "2026-12-29T20:24:42Z",
+            "open_issues": 81,
             "owner": "google",
             "repo": "differential-privacy",
-            "stars": 3381,
+            "stars": 3388,
             "topics": [
               "anonymization",
               "differential-privacy",
@@ -40,8 +40,8 @@
             "id": 162747292,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-18T20:02:28Z",
-            "open_issues": 138,
+            "last_commit": "2026-12-10T06:17:18Z",
+            "open_issues": 139,
             "owner": "tensorflow",
             "repo": "privacy",
             "stars": 2043,
@@ -65,10 +65,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-09-24T18:49:30Z",
-            "open_issues": 95,
+            "open_issues": 105,
             "owner": "meta-pytorch",
             "repo": "opacus",
-            "stars": 1973,
+            "stars": 1977,
             "topics": [
               "deep-learning",
               "differential-privacy",
@@ -92,11 +92,11 @@
             "id": 192547145,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-02T15:07:12Z",
-            "open_issues": 19,
+            "last_commit": "2026-12-21T14:04:20Z",
+            "open_issues": 27,
             "owner": "IBM",
             "repo": "differential-privacy-library",
-            "stars": 921,
+            "stars": 922,
             "topics": [
               "data-privacy",
               "differential-privacy",
@@ -118,11 +118,11 @@
             "id": 9751165,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2025-10-01T15:44:48Z",
-            "open_issues": 67,
+            "last_commit": "2026-12-25T12:31:11Z",
+            "open_issues": 63,
             "owner": "arx-deidentifier",
             "repo": "arx",
-            "stars": 740,
+            "stars": 742,
             "topics": [
               "arx",
               "cross-platform",
@@ -148,10 +148,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-05-11T08:29:17Z",
-            "open_issues": 61,
+            "open_issues": 62,
             "owner": "OpenMined",
             "repo": "PyDP",
-            "stars": 551,
+            "stars": 550,
             "topics": [
               "cpp",
               "differential-privacy",
@@ -175,10 +175,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-06T09:58:20Z",
-            "open_issues": 63,
+            "open_issues": 68,
             "owner": "OpenMined",
             "repo": "PipelineDP",
-            "stars": 285,
+            "stars": 284,
             "topics": []
           },
           "first_seen": "2026-08-28T05:49:53.917Z"
@@ -195,11 +195,11 @@
             "id": 484230611,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T23:57:49Z",
-            "open_issues": 45,
+            "last_commit": "2026-12-29T20:04:35Z",
+            "open_issues": 44,
             "owner": "google-parfait",
             "repo": "jax_privacy",
-            "stars": 200,
+            "stars": 202,
             "topics": []
           },
           "first_seen": "2026-08-28T05:49:53.917Z"
@@ -220,7 +220,7 @@
             "open_issues": 5,
             "owner": "awslabs",
             "repo": "fast-differential-privacy",
-            "stars": 144,
+            "stars": 146,
             "topics": [
               "deep-learning",
               "differential-privacy",
@@ -327,7 +327,7 @@
             "open_issues": 8,
             "owner": "frankmcsherry",
             "repo": "blog",
-            "stars": 2122,
+            "stars": 2121,
             "topics": []
           },
           "first_seen": "2026-08-28T05:49:53.917Z"
@@ -348,7 +348,7 @@
             "open_issues": 8,
             "owner": "frankmcsherry",
             "repo": "blog",
-            "stars": 2122,
+            "stars": 2121,
             "topics": []
           },
           "first_seen": "2026-08-28T05:49:53.917Z"
@@ -358,7 +358,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T17:02:04.388Z",
+    "last_updated": "2027-01-02T02:17:11.041Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of differential privacy libraries, courses, and readings",
@@ -367,10 +367,10 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2026-10-09T12:01:28Z",
-      "open_issues": 1,
+      "open_issues": 2,
       "owner": "menisadi",
       "repo": "awesome-differential-privacy",
-      "stars": 330,
+      "stars": 331,
       "topics": [
         "algorithm",
         "awesome",
